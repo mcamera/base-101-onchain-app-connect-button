@@ -1,4 +1,6 @@
-# Base Traditional Onchain App without a template
+# Base Traditional Onchain App
+
+Adds a wallet connect button without using templates.
 
 Following the steps from the documentation: https://docs.base.org/learn/onchain-app-development/frontend-setup/building-an-onchain-app
 
