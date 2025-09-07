@@ -18,7 +18,7 @@ npm install @rainbow-me/rainbowkit wagmi viem@2.x @tanstack/react-query
 
 3. Create a projectId from [Wallet Connect Cloud](https://cloud.walletconnect.com/).  
     As the **projectId** is public, if you aims to publish this app, you should confige the allowlist.  
-    
+
     This is critical because your WalletConnect Project ID is exposed on the frontend and could be misused by other sites if not properly restricted.  
 
     To configure the WalletConnect allowlist for security:
@@ -35,15 +35,11 @@ First, run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+
+Interact with the Wallet Connect button.
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
